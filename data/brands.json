@@ -30,5 +30,13 @@
     "logo": "",
     "description": "Explore the latest LSKD activewear offers, sale events and savings.",
     "status": "active"
+  },
+  {
+    "name": "Salman Shakeel",
+    "slug": "dasf",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS9F69dCANm1ZZDID5Cd6b6WlIggiJJqSldgG0Al1NtA&s=10",
+    "description": "OnField Test Payment",
+    "status": "active",
+    "id": 5
   }
 ]

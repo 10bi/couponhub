@@ -7,9 +7,9 @@ function showToast(message) { const toast = document.querySelector("#toast"); if
 function brandFor(id) { return storeData.brands.find(item => String(item.id) === String(id) || item.slug === id); }
 function couponCard(coupon) {
   const brand = brandFor(coupon.brandId) || storeData.brands.find(item => item.name.toLowerCase() === String(coupon.brand || "").toLowerCase());
-  const logo = brand?.logo ? `<img class="store-logo" src="${safeText(brand.logo)}" alt="" loading="lazy">` : `<span class="store-logo store-placeholder">${safeText((brand?.name || coupon.brand || "C").charAt(0).toUpperCase())}</span>`;
+  const logo = brand?.logo ? `<img class="store-logo" src="${safeText(brand.logo)}" alt="" loading="lazy">` : `<span class="store-logo store-placeholder"><i class="fa-solid fa-store"></i></span>`;
   const isCode = coupon.type === "code" && coupon.code;
-  return `<article class="coupon-card"><div class="coupon-head">${logo}<div><div class="coupon-brand">${safeText(brand?.name || coupon.brand || "Featured store")}</div><div class="coupon-category">${safeText(coupon.category || "Special offer")}</div></div><div class="coupon-discount">${safeText(coupon.discount || "Deal")}</div></div><h3>${safeText(coupon.title)}</h3><p class="coupon-description">${safeText(coupon.description || "Discover this offer and save on your next order.")}</p><div class="coupon-bottom"><span class="coupon-expiry">${coupon.expiry ? "Expires " + safeText(coupon.expiry) : "Limited-time offer"}</span><button class="copy-button ${isCode ? "" : "deal-button"}" data-code="${safeText(coupon.code || "")}" data-url="${safeText(coupon.url || "#")}" data-type="${isCode ? "code" : "deal"}">${isCode ? "Copy code" : "View deal"} ↗</button></div></article>`;
+  return `<article class="coupon-card"><div class="coupon-head">${logo}<div><div class="coupon-brand">${safeText(brand?.name || coupon.brand || "Featured store")}</div><div class="coupon-category">${safeText(coupon.category || "Special offer")}</div></div><div class="coupon-discount">${safeText(coupon.discount || "Deal")}</div></div><h3>${safeText(coupon.title)}</h3><p class="coupon-description">${safeText(coupon.description || "Discover this offer and save on your next order.")}</p><div class="coupon-bottom"><span class="coupon-expiry">${coupon.expiry ? "Expires " + safeText(coupon.expiry) : "Limited-time offer"}</span><button class="copy-button ${isCode ? "" : "deal-button"}" data-code="${safeText(coupon.code || "")}" data-url="${safeText(coupon.url || "#")}" data-type="${isCode ? "code" : "deal"}">${isCode ? '<i class="fa-regular fa-copy"></i> Copy code' : '<i class="fa-solid fa-arrow-up-right-from-square"></i> View deal'}</button></div></article>`;
 }
 function renderCoupons(filter = "all", query = "") {
   const grid = document.querySelector("#coupon-grid"); if (!grid) return;
@@ -20,12 +20,12 @@ function renderCoupons(filter = "all", query = "") {
 function renderBrands() {
   const grid = document.querySelector("#brand-grid"); if (!grid) return;
   const list = storeData.brands.filter(item => item.status !== "inactive").slice(0, 12);
-  grid.innerHTML = list.length ? list.map(item => `<a class="brand-tile" href="brand.html?slug=${encodeURIComponent(item.slug)}">${item.logo ? `<img src="${safeText(item.logo)}" alt="" loading="lazy">` : `<span class="store-logo store-placeholder">${safeText(item.name.charAt(0))}</span>`}<strong>${safeText(item.name)}</strong></a>`).join("") : '<div class="empty-state">Brands will appear here soon.</div>';
+  grid.innerHTML = list.length ? list.map(item => `<a class="brand-tile" href="brand.html?slug=${encodeURIComponent(item.slug)}">${item.logo ? `<img src="${safeText(item.logo)}" alt="" loading="lazy">` : `<span class="store-logo store-placeholder"><i class="fa-solid fa-store"></i></span>`}<strong>${safeText(item.name)}</strong></a>`).join("") : '<div class="empty-state">Brands will appear here soon.</div>';
 }
 function renderCategories() {
   const grid = document.querySelector("#category-grid"); if (!grid) return;
-  const icons = ["✦","⌂","◈","◎","▣","✧","◉","◇"];
-  grid.innerHTML = storeData.categories.filter(item => item.status !== "inactive").slice(0,8).map((item,index) => `<a class="category-tile" href="coupons.html?category=${encodeURIComponent(item.slug)}"><span class="category-icon">${safeText(item.icon || icons[index % icons.length])}</span><span>${safeText(item.name)}<small>Explore offers →</small></span></a>`).join("");
+  const icons = ["fa-shirt","fa-house","fa-laptop","fa-heart","fa-spa","fa-dumbbell","fa-book","fa-bag-shopping"];
+  grid.innerHTML = storeData.categories.filter(item => item.status !== "inactive").slice(0,8).map((item,index) => `<a class="category-tile" href="coupons.html?category=${encodeURIComponent(item.slug)}"><span class="category-icon"><i class="fa-solid ${safeText(item.icon || icons[index % icons.length])}"></i></span><span>${safeText(item.name)}<small>Explore offers →</small></span></a>`).join("");
 }
 function renderStats() {
   const coupons = document.querySelector("#stat-coupons"), brands = document.querySelector("#stat-brands");

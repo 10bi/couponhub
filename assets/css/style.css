@@ -34,3 +34,31 @@ body{font-family:"Poppins",sans-serif;letter-spacing:-.12px}
 .site-footer{background:#fff}
 .footer-inner{min-height:112px}
 @media(max-width:620px){.hero{padding-top:54px}.hero h1{letter-spacing:-2.8px}.section{padding-top:56px;padding-bottom:56px}.page-hero{padding:48px 0}}
+
+
+/* Refined professional interface */
+:root{--blue:#2457d6;--blue-dark:#1946bd;--ink:#172238;--muted:#748097;--bg:#f7f9fd;--line:#e7ecf4;--shadow:0 18px 48px rgba(25,45,86,.085)}
+body{font-family:"Poppins",sans-serif;-webkit-font-smoothing:antialiased}
+button,a{ -webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(37,99,235,.28);outline-offset:3px}
+.brand-mark{display:grid;place-items:center}
+.brand-mark i{font-size:15px}
+.main-nav a{position:relative;transition:color .2s}
+.main-nav a.active:after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:2px;border-radius:2px;background:var(--blue)}
+.hero{position:relative}
+.hero:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid rgba(37,99,235,.055);left:-240px;top:-220px;pointer-events:none}
+.hero-search{border-color:#e4eaf5}
+.hero-search:focus-within{border-color:#9bb7f7;box-shadow:0 0 0 4px rgba(37,99,235,.07),0 16px 38px rgba(37,78,160,.1)}
+.search-icon{font-size:16px;display:grid;place-items:center;width:28px}
+.search-icon i{color:#8491a8}
+.hero-search button,.nav-cta,.copy-button,.light-button{transition:transform .2s,box-shadow .2s,background .2s}
+.hero-search button:hover,.copy-button:hover{transform:translateY(-1px)}
+.coupon-card,.brand-tile,.category-tile{box-shadow:0 6px 20px rgba(24,43,80,.035)}
+.coupon-card{position:relative;overflow:hidden}
+.coupon-card:after{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(#4d83f4,#2457d6);opacity:0;transition:opacity .2s}
+.coupon-card:hover:after{opacity:1}
+.store-placeholder i{font-size:19px}
+.page-hero{position:relative;overflow:hidden}
+.page-hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(37,99,235,.09);border-radius:50%;right:-100px;top:-160px;box-shadow:0 0 0 35px rgba(37,99,235,.025),0 0 0 70px rgba(37,99,235,.018)}
+.brand-detail{box-shadow:0 8px 28px rgba(24,43,80,.04)}
+@media(max-width:620px){.main-nav a.active:after{display:none}.hero-art{transform:scale(.74);transform-origin:top center}.hero-search button{font-size:12px}}

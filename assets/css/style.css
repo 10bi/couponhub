@@ -62,3 +62,90 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(
 .page-hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(37,99,235,.09);border-radius:50%;right:-100px;top:-160px;box-shadow:0 0 0 35px rgba(37,99,235,.025),0 0 0 70px rgba(37,99,235,.018)}
 .brand-detail{box-shadow:0 8px 28px rgba(24,43,80,.04)}
 @media(max-width:620px){.main-nav a.active:after{display:none}.hero-art{transform:scale(.74);transform-origin:top center}.hero-search button{font-size:12px}}
+
+
+/* CouponHub — premium design system */
+:root{--ink:#172238;--muted:#69778f;--blue:#2457d6;--blue-dark:#1946b8;--line:#e6ebf3;--bg:#f7f9fc;--surface:#fff;--radius:18px;--shadow:0 18px 48px rgba(20,38,75,.075)}
+html{scroll-padding-top:88px}
+body{font-family:"DM Sans",sans-serif;font-size:15px;line-height:1.65;letter-spacing:0;color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand,.nav-cta,.eyebrow,.coupon-discount,.stats-grid strong{font-family:"Manrope",sans-serif}
+h1,h2,h3{color:#172238}
+.container{width:min(1200px,calc(100% - 56px))}
+.site-header{height:82px;background:rgba(255,255,255,.94);border-bottom-color:#e9edf4;box-shadow:0 4px 22px rgba(20,38,75,.035)}
+.brand{font-size:21px;font-weight:800;letter-spacing:-1.15px;gap:11px}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#3477f6,#1949c5);box-shadow:0 7px 15px rgba(36,87,214,.2)}
+.brand-mark i{font-size:16px}
+.main-nav{gap:36px;font-size:13px;font-weight:600;color:#5d6a81}
+.main-nav a{transition:color .2s}
+.main-nav a.active:after{bottom:-12px}
+.nav-cta,.light-button{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:10px;font-size:12px;font-weight:700;box-shadow:0 7px 16px rgba(36,87,214,.16)}
+.nav-cta i,.text-link i{font-size:11px}
+.hero{padding:94px 0 82px;background:radial-gradient(ellipse at 83% 40%,#e4edff 0,transparent 33%),linear-gradient(115deg,#fff 0%,#f8faff 63%,#eff4ff 100%)}
+.hero-grid{gap:56px}
+.eyebrow{font-size:10px;letter-spacing:1.65px;font-weight:800;color:#2457d6}
+.hero h1{font-size:clamp(48px,5.6vw,70px);font-weight:800;line-height:1.08;letter-spacing:-3.8px;margin:19px 0}
+.hero-copy>p{font-size:16px;line-height:1.8;color:#68768d;max-width:475px}
+.hero-search{min-height:62px;border-radius:12px;padding:7px 8px 7px 17px;border:1px solid #e2e8f2;box-shadow:0 12px 30px rgba(28,54,105,.07)}
+.search-icon{font-size:15px;width:25px}
+.search-icon i{color:#8491a7}
+.hero-search input{font-size:13px}
+.hero-search button{padding:13px 18px;border-radius:9px;font-size:12px}
+.hero-search button i{font-size:11px;margin-left:8px}
+.hero-proof{font-size:12px;color:#77849a}
+.hero-art{height:410px}
+.deal-card{border-radius:19px}
+.deal-card-front>strong{font-family:"Manrope",sans-serif;font-weight:800}
+.verified{display:flex;align-items:center;gap:5px}
+.verified i{font-size:11px}
+.float-tag{display:flex;align-items:center;gap:8px;border:1px solid #edf0f6;box-shadow:0 12px 30px rgba(22,42,83,.1);font-size:11px}
+.float-tag i{font-size:12px}
+.stats-grid{padding:25px 0}
+.stats-grid strong{font-size:20px;font-weight:800}
+.stats-grid span{font-size:11px;color:#78849a}
+.section{padding:78px 0}
+.section-heading{margin-bottom:30px}
+.section-heading h2,.newsletter h2{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-1.45px;font-size:34px}
+.section-heading p,.newsletter p{font-size:13px;color:#748097}
+.text-link{display:inline-flex;align-items:center;gap:9px;font-size:12px}
+.filter-chip{padding:9px 16px;border-radius:8px;font-family:"DM Sans",sans-serif;font-size:11px}
+.filter-chip.active{background:#eaf0ff;border-color:#d8e3ff}
+.coupon-grid{gap:18px}
+.coupon-card{border:1px solid #e8edf4;border-radius:15px;padding:20px;background:#fff;box-shadow:0 5px 18px rgba(22,42,83,.025);transition:transform .22s,border-color .22s,box-shadow .22s}
+.coupon-card:hover{transform:translateY(-4px);border-color:#d4e0fa;box-shadow:0 16px 36px rgba(22,42,83,.085)}
+.coupon-head{gap:12px}
+.store-logo{width:46px;height:46px;border-radius:11px;border-color:#edf0f5}
+.store-placeholder{background:#f0f4fb;color:#49658f}
+.store-placeholder i{font-size:15px}
+.coupon-brand{font-family:"Manrope",sans-serif;font-size:12px;font-weight:800}
+.coupon-category{font-size:10px;color:#8390a5}
+.coupon-discount{font-size:16px;font-weight:800;color:#2457d6}
+.coupon-card h3{font-size:13px;line-height:1.5;font-weight:750;letter-spacing:-.2px;margin:17px 0 6px}
+.coupon-description{font-size:11px;line-height:1.65;color:#7a879b}
+.coupon-bottom{padding-top:13px}
+.coupon-expiry{font-size:10px;color:#929db0}
+.copy-button{display:inline-flex;align-items:center;gap:7px;padding:9px 11px;border-radius:8px;font-family:"DM Sans",sans-serif;font-size:10px;font-weight:700}
+.copy-button i{font-size:10px}
+.brand-grid{gap:14px}
+.brand-tile{padding:20px 12px;border-radius:13px;border-color:#e8edf4;transition:transform .2s,border-color .2s,box-shadow .2s}
+.brand-tile:hover{transform:translateY(-3px);border-color:#d2def6;box-shadow:0 13px 28px rgba(22,42,83,.07)}
+.brand-tile strong{font-family:"Manrope",sans-serif;font-size:11px;font-weight:750}
+.category-grid{gap:13px}
+.category-tile{padding:18px;border-radius:13px;font-family:"Manrope",sans-serif;font-size:12px;font-weight:750;transition:transform .2s,border-color .2s}
+.category-tile:hover{transform:translateY(-2px)}
+.category-icon{width:42px;height:42px;border-radius:11px;background:#eef3ff;color:#285bd0;border:1px solid #e2eaff;font-size:15px}
+.category-icon i{font-size:15px}
+.newsletter{background:linear-gradient(110deg,#17294c,#203b70);padding:52px 0}
+.newsletter h2{font-size:30px}
+.newsletter p{font-size:12px}
+.light-button{font-family:"DM Sans",sans-serif}
+.page-hero{padding:65px 0;background:linear-gradient(115deg,#edf3ff,#f8faff)}
+.page-hero h1{font-family:"Manrope",sans-serif;font-size:39px;font-weight:800;letter-spacing:-1.7px}
+.page-hero p{font-size:13px;color:#748097}
+.page-toolbar input{font-family:"DM Sans",sans-serif;font-size:13px;padding:14px 16px}
+.brand-detail{border-radius:15px;padding:26px;box-shadow:0 8px 25px rgba(22,42,83,.04)}
+.brand-detail h1{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:-.8px}
+.site-footer{border-top:1px solid #e9edf4}
+.footer-inner p,.footer-inner>span{font-size:11px;color:#8994a7}
+.toast{font-family:"DM Sans",sans-serif;box-shadow:0 12px 35px rgba(15,25,45,.2)}
+@media(max-width:850px){.hero{padding:68px 0 55px}.hero-grid{gap:20px}.section{padding:62px 0}}
+@media(max-width:620px){.container{width:calc(100% - 34px)}.site-header{height:68px}.brand{font-size:19px}.brand-mark{width:34px;height:34px}.hero{padding:52px 0 30px}.hero h1{font-size:47px;letter-spacing:-2.8px}.hero-copy>p{font-size:14px}.hero-art{height:285px;margin-top:0;transform:scale(.76);transform-origin:top center}.section{padding:53px 0}.section-heading h2{font-size:29px}.page-hero h1{font-size:32px}.newsletter h2{font-size:26px}}

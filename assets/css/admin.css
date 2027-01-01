@@ -36,3 +36,25 @@ tbody tr:hover{background:#fafcff}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:#8bb0ff;box-shadow:0 0 0 3px #2563eb12}
 @media(max-width:900px){.sidebar{width:220px}.admin-main{margin-left:220px}.admin-content{padding:26px}}
 @media(max-width:650px){.sidebar{width:252px}.admin-main{margin:0}.admin-topbar{padding:0 15px}.admin-content{padding:23px 15px}.panel{padding:15px}}
+
+
+/* Professional dashboard refinements */
+:root{--blue:#2457d6;--line:#e7ecf4;--bg:#f7f9fd}
+body{font-family:"Poppins",sans-serif;-webkit-font-smoothing:antialiased}
+.sidebar{box-shadow:8px 0 28px rgba(23,39,72,.025)}
+.admin-brand .brand-mark{display:grid;place-items:center}
+.admin-brand .brand-mark i{font-size:15px}
+.side-link{display:flex;align-items:center;gap:9px;transition:background .18s,color .18s,transform .18s}
+.side-link span{display:inline-grid;place-items:center;flex:0 0 28px}
+.side-link:hover{transform:translateX(2px)}
+.side-link span i{font-size:14px}
+.admin-topbar{backdrop-filter:blur(14px)}
+.metric-card{transition:transform .2s,box-shadow .2s}
+.metric-card:hover{transform:translateY(-3px);box-shadow:0 15px 34px rgba(27,44,82,.075)}
+.panel{box-shadow:0 8px 26px rgba(27,44,82,.035)}
+.primary-button{background:linear-gradient(135deg,#3478f6,#2457d6)}
+.table-wrap table tbody tr{transition:background .15s}
+.status-pill{letter-spacing:.15px}
+.mobile-nav{color:var(--blue);padding:8px 10px;border-radius:8px}
+.mobile-nav:hover{background:#edf3ff}
+@media(max-width:650px){.admin-topbar{height:66px}.welcome-row,.section-title-row{align-items:flex-start;flex-direction:column}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-card{padding:15px}.metric-card strong{font-size:26px}}

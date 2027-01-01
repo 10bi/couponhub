@@ -253,5 +253,20 @@
     "url": "https://www.lskd.co/",
     "featured": false,
     "status": "active"
+  },
+  {
+    "title": "dasf",
+    "discount": "asdf",
+    "brandId": "6",
+    "type": "deal",
+    "code": "lkjklj",
+    "expiry": "2028-12-12",
+    "url": "https://www.wikipedia.org/",
+    "category": "lemon",
+    "status": "active",
+    "description": "10% off lmon",
+    "id": 19,
+    "brand": "quaid e azam",
+    "featured": false
   }
 ]

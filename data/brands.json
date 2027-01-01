@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Amazon",
+    "slug": "amazon",
+    "logo": "",
+    "description": "Explore offers and savings from Amazon.",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Nike",
+    "slug": "nike",
+    "logo": "",
+    "description": "Discover the latest Nike offers and promotions.",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Walmart",
+    "slug": "walmart",
+    "logo": "",
+    "description": "Find savings on everyday essentials at Walmart.",
+    "status": "active"
+  }
+]

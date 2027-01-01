@@ -58,3 +58,47 @@ body{font-family:"Poppins",sans-serif;-webkit-font-smoothing:antialiased}
 .mobile-nav{color:var(--blue);padding:8px 10px;border-radius:8px}
 .mobile-nav:hover{background:#edf3ff}
 @media(max-width:650px){.admin-topbar{height:66px}.welcome-row,.section-title-row{align-items:flex-start;flex-direction:column}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-card{padding:15px}.metric-card strong{font-size:26px}}
+
+
+/* CouponHub — premium dashboard design system */
+:root{--ink:#172238;--muted:#718097;--blue:#2457d6;--line:#e6ebf3;--bg:#f6f8fc}
+body{font-family:"DM Sans",sans-serif;font-size:13px;line-height:1.6;color:#172238;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.admin-brand,.metric-card strong{font-family:"Manrope",sans-serif}
+.sidebar{width:252px;padding:27px 17px;border-right:1px solid #e8edf4;box-shadow:8px 0 28px rgba(20,38,75,.025)}
+.admin-brand{font-size:20px;font-weight:800;letter-spacing:-1px;padding:0 9px 39px}
+.admin-brand .brand-mark{width:37px;height:37px;border-radius:11px;background:linear-gradient(145deg,#3477f6,#1949c5);box-shadow:0 7px 15px rgba(36,87,214,.18)}
+.side-label{font-size:9px;letter-spacing:1.5px;color:#9aa5b7}
+.side-link{display:flex;align-items:center;gap:10px;padding:12px 13px;border-radius:9px;font-family:"DM Sans",sans-serif;font-size:12px;font-weight:650;transition:background .18s,color .18s,transform .18s}
+.side-link span{display:inline-grid;place-items:center;width:27px;flex:0 0 27px;font-size:13px}
+.side-link.active{background:#edf3ff;color:#2457d6;box-shadow:inset 3px 0 #2457d6}
+.side-link:hover{transform:translateX(2px)}
+.admin-main{margin-left:252px}
+.admin-topbar{height:76px;padding:0 38px;box-shadow:0 3px 16px rgba(20,38,75,.025)}
+.admin-content{max-width:1340px;padding:38px}
+.welcome-row h1,.section-title-row h1{font-family:"Manrope",sans-serif;font-size:30px;font-weight:800;letter-spacing:-1.3px}
+.welcome-row p,.section-title-row p{font-size:12px;color:#7a879b}
+.metric-grid{gap:16px}
+.metric-card,.panel{border:1px solid #e8edf4;border-radius:14px;box-shadow:0 7px 23px rgba(20,38,75,.035)}
+.metric-card{padding:21px;transition:transform .2s,box-shadow .2s}
+.metric-card:hover{transform:translateY(-3px);box-shadow:0 15px 34px rgba(20,38,75,.075)}
+.metric-card>span{font-size:11px;font-weight:650;color:#69778f}
+.metric-card strong{font-size:30px;font-weight:800;letter-spacing:-1px}
+.metric-card small{font-size:10px;color:#96a0b1}
+.panel{padding:22px}
+.panel-heading h2{font-family:"Manrope",sans-serif;font-size:14px;font-weight:800}
+.panel-heading p{font-size:10px;color:#8793a6}
+.primary-button,.secondary-button,.subtle-button{font-family:"DM Sans",sans-serif;font-size:11px;font-weight:700;border-radius:9px;transition:transform .18s,box-shadow .18s}
+.primary-button{background:linear-gradient(135deg,#3478f6,#2457d6);box-shadow:0 6px 14px rgba(36,87,214,.15)}
+.primary-button:hover{transform:translateY(-1px);box-shadow:0 9px 18px rgba(36,87,214,.22)}
+.primary-button i{font-size:10px;margin-right:5px}
+table th{font-family:"Manrope",sans-serif;font-size:9px;letter-spacing:1px;color:#8995a8}
+table td{font-size:11px}
+tbody tr:hover{background:#f9fbff}
+.notice-card{border-radius:13px;background:linear-gradient(110deg,#edf3ff,#f8faff);border-color:#e3eaff}
+.notice-card>span{color:#2457d6}
+.modal{border-radius:17px}
+.modal-heading h2{font-family:"Manrope",sans-serif;font-weight:800}
+.field label{font-family:"DM Sans",sans-serif;font-size:11px}
+.field input,.field select,.field textarea{font-family:"DM Sans",sans-serif;font-size:12px}
+@media(max-width:900px){.sidebar{width:230px}.admin-main{margin-left:230px}.admin-content{padding:26px}}
+@media(max-width:650px){.sidebar{width:252px}.admin-main{margin-left:0}.admin-content{padding:22px 15px}.admin-topbar{padding:0 15px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

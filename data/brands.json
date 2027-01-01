@@ -22,5 +22,13 @@
     "logo": "",
     "description": "Find savings on everyday essentials at Walmart.",
     "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "LSKD",
+    "slug": "lskd",
+    "logo": "",
+    "description": "Explore the latest LSKD activewear offers, sale events and savings.",
+    "status": "active"
   }
 ]

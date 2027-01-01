@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "brandId": 1,
+    "brand": "Amazon",
+    "title": "Save on your next order",
+    "description": "Add your promo code at checkout to unlock this special saving.",
+    "code": "WELCOME10",
+    "discount": "10% OFF",
+    "type": "code",
+    "category": "Electronics",
+    "expiry": "2027-12-31",
+    "url": "https://www.amazon.com/",
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "brandId": 2,
+    "brand": "Nike",
+    "title": "Extra savings on selected styles",
+    "description": "Explore selected styles and current offers from Nike.",
+    "code": "",
+    "discount": "UP TO 30%",
+    "type": "deal",
+    "category": "Fashion",
+    "expiry": "2027-12-31",
+    "url": "https://www.nike.com/",
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "brandId": 3,
+    "brand": "Walmart",
+    "title": "Discover weekly value picks",
+    "description": "Shop a selection of everyday essentials and featured deals.",
+    "code": "SAVE5",
+    "discount": "$5 OFF",
+    "type": "code",
+    "category": "Home & Kitchen",
+    "expiry": "2027-12-31",
+    "url": "https://www.walmart.com/",
+    "featured": false,
+    "status": "active"
+  }
+]

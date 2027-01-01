@@ -24,8 +24,8 @@ function renderBrands() {
 }
 function renderCategories() {
   const grid = document.querySelector("#category-grid"); if (!grid) return;
-  const icons = ["fa-shirt","fa-house","fa-laptop","fa-heart","fa-spa","fa-dumbbell","fa-book","fa-bag-shopping"];
-  grid.innerHTML = storeData.categories.filter(item => item.status !== "inactive").slice(0,8).map((item,index) => `<a class="category-tile" href="coupons.html?category=${encodeURIComponent(item.slug)}"><span class="category-icon"><i class="fa-solid ${safeText(item.icon || icons[index % icons.length])}"></i></span><span>${safeText(item.name)}<small>Explore offers →</small></span></a>`).join("");
+  const icons = { electronics:"fa-laptop", fashion:"fa-shirt", "home-kitchen":"fa-house", beauty:"fa-spa", sports:"fa-dumbbell", health:"fa-heart-pulse", books:"fa-book-open", travel:"fa-plane" };
+  grid.innerHTML = storeData.categories.filter(item => item.status !== "inactive").slice(0,8).map((item,index) => `<a class="category-tile" href="coupons.html?category=${encodeURIComponent(item.slug)}"><span class="category-icon"><i class="fa-solid ${safeText(/^fa-[a-z0-9-]+$/.test(item.icon || "") ? item.icon : (icons[item.slug] || "fa-tag"))}"></i></span><span>${safeText(item.name)}<small>Explore offers →</small></span></a>`).join("");
 }
 function renderStats() {
   const coupons = document.querySelector("#stat-coupons"), brands = document.querySelector("#stat-brands");

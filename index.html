@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover verified promo codes, exclusive deals and the latest discounts from popular brands.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>CouponHub — Save more on every order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span>coupon<span class="brand-accent">hub</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a><a href="#brands">Brands</a><a href="#categories">Categories</a>
+    </nav>
+    <a class="nav-cta" href="#deals">Explore deals <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> SMART SHOPPING STARTS HERE</div>
+        <h1>Good deals.<br><span>Better decisions.</span></h1>
+        <p>Find hand-picked promo codes and offers from brands you love. More savings, less searching.</p>
+        <form class="hero-search" id="search-form"><span class="search-icon">⌕</span><input id="search-input" type="search" placeholder="Search brands, stores or coupons..." aria-label="Search coupons"><button type="submit">Find deals <span>→</span></button></form>
+        <div class="hero-proof"><span class="proof-avatars"><i>C</i><i>H</i><i>+</i></span><span>Fresh deals, updated regularly</span></div>
+      </div>
+      <div class="hero-art" aria-label="CouponHub savings illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="deal-card deal-card-back"><small>EXTRA SAVINGS</small><strong>15% OFF</strong><span>your next order</span></div>
+        <div class="deal-card deal-card-front"><div class="deal-top"><span class="mini-logo">C</span><span class="verified">✓ VERIFIED</span></div><small>YOUR EXCLUSIVE DEAL</small><strong>20%<em>OFF</em></strong><div class="deal-dash"></div><span class="deal-code">SAVE MORE TODAY</span></div>
+        <span class="float-tag tag-top">✦ Smart savings</span><span class="float-tag tag-bottom">✓ Deals worth opening</span>
+      </div>
+    </div>
+  </section>
+  <section class="stats-strip"><div class="container stats-grid"><div><strong id="stat-coupons">—</strong><span>Available deals</span></div><div><strong id="stat-brands">—</strong><span>Popular brands</span></div><div><strong>Updated</strong><span>Fresh offers regularly</span></div></div></section>
+  <section class="section" id="deals"><div class="container"><div class="section-heading"><div><span class="eyebrow">THE GOOD STUFF</span><h2>Latest <span>coupons & deals</span></h2><p>Offers to make your next checkout feel even better.</p></div><a class="text-link" href="coupons.html">View all deals <span>→</span></a></div><div class="filter-row" id="coupon-filters"><button class="filter-chip active" data-filter="all">All deals</button><button class="filter-chip" data-filter="code">Promo codes</button><button class="filter-chip" data-filter="deal">Deals</button></div><div class="coupon-grid" id="coupon-grid"><div class="loading-state">Finding the latest deals…</div></div></div></section>
+  <section class="section brands-section" id="brands"><div class="container"><div class="section-heading"><div><span class="eyebrow">SHOP YOUR FAVOURITES</span><h2>Popular <span>brands</span></h2><p>Discover offers from stores you already love.</p></div><a class="text-link" href="brands.html">Browse brands <span>→</span></a></div><div class="brand-grid" id="brand-grid"><div class="loading-state">Loading brands…</div></div></div></section>
+  <section class="section category-section" id="categories"><div class="container"><div class="section-heading"><div><span class="eyebrow">A DEAL FOR EVERYONE</span><h2>Explore by <span>category</span></h2><p>Go straight to the things on your shopping list.</p></div></div><div class="category-grid" id="category-grid"></div></div></section>
+  <section class="newsletter"><div class="container newsletter-inner"><div><span class="eyebrow">DON'T MISS A DEAL</span><h2>Make room for <span>more savings.</span></h2><p>Bookmark CouponHub and check back for new offers.</p></div><a class="light-button" href="#deals">Explore coupons <span>→</span></a></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">C</span><span>coupon<span class="brand-accent">hub</span></span></a><p>Smarter shopping starts with a better deal.</p><span>© <span id="year"></span> CouponHub. All rights reserved.</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
